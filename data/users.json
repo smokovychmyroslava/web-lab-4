@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@greenbook.com",
+    "password": "admin123",
+    "isAdmin": true
+  },
+  {
+    "id": 2,
+    "name": "M",
+    "email": "user@greenbook.com",
+    "password": "123456",
+    "isAdmin": false
+  }
+]
